@@ -28,5 +28,5 @@ Workout descriptions are general examples, not individualized medical or fitness
 
 ## License
 
-No license is included yet. Choose one before making the repository public so reuse terms are clear.
+No license is included yet. Choose one if you want to grant others explicit reuse rights.
 
